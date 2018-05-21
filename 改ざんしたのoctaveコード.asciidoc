@@ -1,7 +1,6 @@
-for
-pkg load image;
-startCpuT = cputime;
-exist wv_Ave;
+  **_<pre><code></code></pre>_**pkg load image;
+ startCpuT = cputime;
+ exist wv_Ave;
 
 %---------- 1. 初期条件 ----------
 N_pt=6250; % ポイント数を設定　　　　　　　　 ※サンプル数に応じて変更
@@ -137,3 +136,5 @@ nmin = floor((ntime-nhour*3600)/60);
 nsec = ntime-nhour*3600-nmin*60;
 printf('%d%s%02d%s%04.1f%s\n',nhour,'h',nmin,'m',nsec,'s');
 
+
+***
